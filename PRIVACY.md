@@ -1,14 +1,14 @@
 # Tethera Privacy Policy / 隐私政策
 
-Effective date / 生效日期：2026-11-22
+Effective date / 生效日期：2026-12-05
 
 [English](#english) · [简体中文](#简体中文)
 
 ## English
 
-Tethera is an iPhone and iPad client for [Herdr](https://herdr.dev). It shows the coding-agent sessions (such as Claude Code and Codex) that Herdr runs on your own computer, and lets you reply to them. Tethera is developed by Tianang Han ("we").
+Tethera is an iPhone and iPad client for [Herdr](https://herdr.dev). It shows the coding-agent sessions (such as Claude Code and Codex) that Herdr runs on your own computer, and lets you reply to them. Tethera is developed by TetheraHQ ("we").
 
-**Short version:** we have no accounts, no analytics, no ads and no tracking. Your sessions travel between your phone and your own computer. The only data our servers keep is what is needed to send you push notifications.
+**Short version:** we have no accounts, no analytics, no ads and no tracking. Your sessions travel between your phone and your own computer. Our servers only store data for optional features you explicitly turn on or use (push notifications, in-app feedback, and token-usage squads).
 
 ### What stays on your devices
 
@@ -26,7 +26,9 @@ Tethera is an iPhone and iPad client for [Herdr](https://herdr.dev). It shows th
   - when the registration was created and when a notification was last sent.
 
   When your computer has something for you (an agent finished, or is waiting for your confirmation), your computer sends the notification text (such as the session title and the agent's latest message) to the push service, which forwards it to Apple for delivery. The text is not stored and not logged. Tokens are deleted when you turn notifications off, or when Apple reports that a token is no longer valid.
-- **Update checks.** The app may make one request to GitHub (`github.com/Ami0307/tethera-releases`) to check for the latest connector version. GitHub's own privacy policy applies to that request.
+- **In-app feedback.** Only when you choose to submit feedback inside the app, it is sent to our feedback service (`tethera-push.borry.org/feedback/v1`). The service stores your feedback text, any screenshots you attach, basic device and app version info, optional redacted diagnostics you choose to include, an optional contact email if you provide one, and a SHA-256 hash of a random device key (the plain key is never stored). Server logs do not record feedback text, emails, diagnostics or images.
+- **Token-usage squads.** Only if you create or join a squad, the app communicates with our squad service (`tethera-push.borry.org/squad/v1`). The service stores hashed passcodes and member credentials (never in plain text), your chosen squad nickname, weekly and monthly token usage per model that you report, and leaderboard settlement and award records. Leaving a squad deletes your membership and award records; disbanding a squad deletes all of its data. Settled period usage and award records are automatically deleted 180 days after settlement.
+- **Update checks.** The app may make one request to GitHub (`github.com/TetheraHQ/tethera-releases`) to check for the latest connector version. GitHub's own privacy policy applies to that request.
 
 ### What we do not do
 
@@ -38,13 +40,13 @@ Tethera is a developer tool and is not directed at children.
 
 ### Changes and contact
 
-If this policy changes, the new version will be published at this address with a new effective date. Questions: open an issue at <https://github.com/Ami0307/tethera-releases/issues>.
+If this policy changes, the new version will be published at this address with a new effective date. Questions: open an issue at <https://github.com/TetheraHQ/tethera-releases/issues>.
 
 ## 简体中文
 
-Tethera 是 [Herdr](https://herdr.dev) 的 iPhone / iPad 客户端，用来查看并回复 Herdr 在你自己电脑上运行的编程 agent 会话（例如 Claude Code、Codex）。Tethera 由 Tianang Han（下称「我们」）开发。
+Tethera 是 [Herdr](https://herdr.dev) 的 iPhone / iPad 客户端，用来查看并回复 Herdr 在你自己电脑上运行的编程 agent 会话（例如 Claude Code、Codex）。Tethera 由 TetheraHQ（下称「我们」）开发。
 
-**简要说明：** 没有账号、没有统计分析、没有广告、不追踪。你的会话只在手机和你自己的电脑之间传输。我们的服务器只保存发送推送通知所必需的数据。
+**简要说明：** 没有账号、没有统计分析、没有广告、不追踪。你的会话只在手机和你自己的电脑之间传输。我们的服务器只保存你主动开启或使用的可选功能所需的数据（推送通知、应用内反馈、Token 用量小队）。
 
 ### 留在你设备上的数据
 
@@ -62,7 +64,9 @@ Tethera 是 [Herdr](https://herdr.dev) 的 iPhone / iPad 客户端，用来查�
   - 登记时间和最近一次推送的时间。
 
   当电脑上有事需要你（agent 完成了，或在等你确认），电脑会把通知文字（如会话标题、agent 最后一条消息）发给推送服务，由它转交 Apple 送达。这些文字不保存、不写日志。关闭通知，或 Apple 告知 token 已失效时，token 会被删除。
-- **检查更新。** App 可能向 GitHub（`github.com/Ami0307/tethera-releases`）发一次请求，查询连接器的最新版本。该请求适用 GitHub 的隐私政策。
+- **应用内反馈。** 仅当你主动在 App 内提交反馈时，才会发送给我们的反馈服务（`tethera-push.borry.org/feedback/v1`）。服务保存你提交的反馈正文、可选附带的图片、基础设备与版本信息、你选择附带的打码诊断记录、选填的联系邮箱，以及手机随机密钥的 SHA-256 摘要（不保存明文密钥）。服务端日志不记录反馈正文、邮箱、诊断记录或图片内容。
+- **Token 用量小队。** 仅当你主动创建或加入小队时，App 才会连接我们的小队服务（`tethera-push.borry.org/squad/v1`）。服务保存小队口令与成员凭据的哈希（不存明文）、你填写的小队昵称、按周/按月上报的各模型 token 用量，以及定榜与获奖记录。退出小队时会删除你的成员与获奖记录，解散小队时会删除全部数据；已定榜周期的用量与定榜记录在定榜满 180 天后自动清理。
+- **检查更新。** App 可能向 GitHub（`github.com/TetheraHQ/tethera-releases`）发一次请求，查询连接器的最新版本。该请求适用 GitHub 的隐私政策。
 
 ### 我们不做的事
 
@@ -74,4 +78,4 @@ Tethera 是开发者工具，不面向儿童。
 
 ### 变更与联系
 
-本政策如有变更，新版本会发布在同一地址并更新生效日期。如有问题，请在 <https://github.com/Ami0307/tethera-releases/issues> 提 issue。
+本政策如有变更，新版本会发布在同一地址并更新生效日期。如有问题，请在 <https://github.com/TetheraHQ/tethera-releases/issues> 提 issue。
